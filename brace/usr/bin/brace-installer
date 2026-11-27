@@ -289,7 +289,7 @@ prepareOperation "biRemoval_gnome_unwanted";
 declare -a packagesFedora=('rygel' 'gnome-user-share' 'gnome-remote-desktop');
 prepareOperation "biRemoval_gnome_sharing";
 
-declare -a packagesFedora=('eog' 'totem' 'evince' 'cheese');
+declare -a packagesFedora=('eog' 'totem' 'evince*' 'cheese');
 if [ ! -x /usr/bin/cinnamon ]; then
 	packagesFedora+=('gnome-terminal');
 fi;
