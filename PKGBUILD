@@ -1,6 +1,6 @@
 # Maintainer: Tavi <tavi@divested.dev>
 pkgname=brace
-pkgver=20261117
+pkgver=20261206
 pkgrel=1
 pkgdesc="Increases privacy/security through various configs."
 arch=('any')

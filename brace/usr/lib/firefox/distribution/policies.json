@@ -27,6 +27,10 @@
 			"SpeechRecognition": {
 				"Value": "blocked",
 				"Locked": true
+			},
+			"CustomWidgets": {
+				"Value": "blocked",
+				"Locked": true
 			}
 		},
 		"AutofillAddressEnabled": false,
