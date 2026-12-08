@@ -345,6 +345,9 @@ declare -a packagesDebian=('i965-va-driver');
 declare -a packagesFedora=('libva-intel-driver');
 prepareOperation "biWant_lib_VAAPI_legacy";
 
+declare -a packagesFedora=('openssh-server');
+prepareOperation "biWant_ssh_daemon";
+
 declare -a packagesFedora=('podman' '@container-management');
 prepareOperation "biWant_cli_containers";
 
