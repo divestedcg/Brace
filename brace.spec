@@ -1,5 +1,5 @@
 Name: brace
-Version: 20261208
+Version: 20261210
 Release: 1
 Summary: Increases privacy/security through various configs
 License: AGPLv3+
