@@ -259,6 +259,7 @@
 	"ReportDeviceVpdInfo": false,
 	"WebRtcIPHandling": "disable_non_proxied_udp",
 	"WebRtcPostQuantumKeyAgreement": true,
+	"WebRtcRtpHeaderEncryptionEnabled": true,
 	"TorDisabled": true,
 	"BraveRewardsDisabled": true,
 	"BraveSearchResultAdsEnabled": false,
