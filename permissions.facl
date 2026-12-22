@@ -573,6 +573,16 @@ user::rw-
 group::r--
 other::r--
 
+# file: brace/usr/lib/systemd/system.conf.d
+user::rwx
+group::r-x
+other::r-x
+
+# file: brace/usr/lib/systemd/system.conf.d/brace.conf
+user::rw-
+group::r--
+other::r--
+
 # file: brace/usr/lib/systemd/user
 user::rwx
 group::r-x

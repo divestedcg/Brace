@@ -33,9 +33,8 @@ export GST_VAAPI_ALL_DRIVERS=1;
 # disable unnecessary gst plugins TODO: there are like 1,200 of them
 #GST_PLUGIN_FEATURE_RANK=pluginA:NONE,pluginB:NONE...
 
-# disable thread local malloc cache
-export GLIBC_TUNABLES='glibc.malloc.tcache_count=0';
-#TODO: handle glibc.cpu.x86_shstk=on:glibc.cpu.hwcaps=SHSTK via tunables.conf
+# disable thread local malloc cache and enable shadow stack usage
+export GLIBC_TUNABLES='glibc.malloc.tcache_count=0:glibc.cpu.x86_shstk=permissive:glibc.cpu.x86_ibt=permissive:glibc.cpu.hwcaps=SHSTK';
 
 # disable JavaScript JIT, credit @RKNF404
 # https://trac.webkit.org/wiki/EnvironmentVariables
